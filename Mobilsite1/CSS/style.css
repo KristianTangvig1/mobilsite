@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap");
+body {
+  background-color: #aec0ff;
+}
+header ul {
+  list-style: none;
+  padding: 1em;
+  display: flex;
+}
+header li {
+  margin: 0.5em;
+  border: 1px solid black;
+  padding: 0.2em;
+  background-color: white;
+  color: black;
+}
+header li:hover {
+  background-color: black;
+  color: white;
+}
+img {
+  max-width: 100%;
+  border: 3px solid black;
+  padding: 1em;
+  background-color: white;
+}
+h1 {
+  font-family: "Alegreya", serif;
+  font-weight: 800;
+  font-size: 250%;
+  font-style: italic;
+  border-bottom: 3px dotted black;
+}
+h2 {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 200%;
+  border-bottom: 3px solid black;
+}
+dt {
+  font-weight: bolder;
+}
+dd {
+  border-bottom: 3px solid black;
+}
